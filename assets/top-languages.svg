@@ -168,7 +168,7 @@
           data-testid="lang-progress"
           x="149.45"
           y="0"
-          width="37.7"
+          width="37.69"
           height="8"
           fill="#3572A5"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="187.14999999999998"
+          x="187.14"
           y="0"
-          width="37.34"
+          width="37.35"
           height="8"
           fill="#dea584"
         />
@@ -219,7 +219,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 25.36%
+        JavaScript 25.35%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -247,7 +247,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 14.93%
+        Rust 14.94%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
